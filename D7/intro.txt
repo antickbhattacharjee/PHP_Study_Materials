@@ -1,0 +1,40 @@
+Php File handling modes and their features.
+
+Read Mode - 'r'
+Open a file for read only. The file pointer is placed at the beginning of the file.
+If the file does not exist, fopen() will return FALSE and an error of level E_WARNING
+will be issued.
+
+Read and Write Mode - 'r+'
+Open a file for read and write. The file pointer is placed at the beginning of the file
+If the file does not exist, fopen() will return FALSE and an error of level E_WARNING
+will be issued.
+
+Write Mode - 'w'
+Open a file for write only. The file pointer is placed at the beginning of the file
+and the file is truncated to zero length. If the file does not exist, attempt to create
+it. If the file cannot be created, fopen() will return FALSE and an error of level
+E_WARNING will be issued.
+
+Write and Read Mode - 'w+'
+Open a file for read and write. The file pointer is placed at the beginning of the file
+and the file is truncated to zero length. If the file does not exist, attempt to create
+it. If the file cannot be created, fopen() will return FALSE and an error of level
+E_WARNING will be issued.
+
+Append Mode - 'a'
+Open a file for write only. The file pointer is placed at the end of the file.
+If the file does not exist, attempt to create it. If the file cannot be created,
+fopen() will return FALSE and an error of level E_WARNING will be issued.
+
+Append and Read Mode - 'a+'
+Open a file for read and write. The file pointer is placed at the end of the file
+If the file does not exist, attempt to create it. If the file cannot be created,
+fopen() will return FALSE and an error of level E_WARNING will be issued.
+
+
+fopen() - Opens a file or URL - fopen("filename", "mode");
+fwrite() - Writes to a file - fwrite($file, $text);
+fread() - Reads a file - fread($file, filesize("filename"));
+fclose() - Closes an open file pointer - fclose($file);
+unlink() - Delete the file from directory - unlink("filename")

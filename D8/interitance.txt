@@ -1,0 +1,62 @@
+1. Single Inheritance
+    Definition:
+    Single inheritance is a type of inheritance in OOP where one child class inherits from a single parent class.
+
+    Key Points:
+    >>There is one parent and one child.
+    >>The child class can access the properties and methods of the parent class.
+    >>Useful when you want to extend functionality of a single class.
+
+    Example in real life:
+    >>Parent: Vehicle
+    >>Child: Car → inherits features of Vehicle like speed, fuel capacity, etc.
+
+    Advantages:
+    >>Simple and easy to implement
+    >>Clear relationship between classes
+
+2. Multi-Level Inheritance
+    Definition:
+    Multi-level inheritance is a type of inheritance in OOP where a class is derived from another derived class, forming a chain of inheritance.
+
+    Key Points:
+    >>There is a grandparent → parent → child relationship.
+    >>Properties and methods are inherited through the chain.
+    >>Useful to model hierarchical relationships that need multiple levels of abstraction.
+
+    Example in real life:
+    >>Grandparent Class: Vehicle
+    >>Parent Class: Car (inherits Vehicle)
+    >>Child Class: SportsCar (inherits Car)
+    >>SportsCar automatically gets properties of both Car and Vehicle
+
+    Advantages:
+    >>Promotes code reusability across multiple levels
+    >>Helps in gradual specialization of classes
+
+3. Hierarchical Inheritance
+    Definition:
+    Hierarchical inheritance is a type of inheritance in OOP where multiple child classes inherit from a single parent class.
+
+    Key Points:
+    >>One parent, multiple children
+    >>Each child class can have its own additional features, while inheriting common features from parent
+    >>Useful to model systems where different objects share common functionality
+
+    Example in real life:
+    >>Parent Class: Vehicle
+    >>Child Classes: Car, Bike, Bus → all inherit from Vehicle
+    >>Each child can have its own specific features, e.g., Car has doors, Bike has handle type
+
+    Advantages:
+    >>Reuse of common functionality in multiple child classes
+    >>Reduces code duplication
+
+Comparison Table
+| Feature			| Single Inheritance	| Multi-Level Inheritance		| Hierarchical Inheritance                     |
+| ------------------------- 	| --------------------------- 	| ---------------------------- 		| -------------------------------------------- |
+| **Parent-Child Relation** 	| One parent, one child       	| Grandparent → Parent → Child 	| One parent, multiple children           |
+| **Complexity**            	| Simple                      	| Moderate                     		| Moderate                                     |
+| **Code Reusability**      	| Limited to one child        	| High, across levels          		| High, across multiple children      |
+| **Real-world Example**    	| Vehicle → Car               	| Vehicle → Car → SportsCar    	| Vehicle → Car, Bike, Bus                     |
+| **Usage**                 	| Simple extension of a class 	| Gradual specialization       		| Sharing common features with many subclasses |

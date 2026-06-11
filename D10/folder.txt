@@ -1,0 +1,10 @@
+|
+|_controller
+    |_UserContrller.php
+|_model
+    |_User.php
+|_view
+    |_login.php
+|
+|_index.php
+|

@@ -1,0 +1,32 @@
+1. Abstract Class in PHP
+    An abstract class is a class that cannot be instantiated directly. 
+    It is meant to serve as a base class for other classes. 
+    Abstract classes can contain:
+    >>Abstract methods (without body) → must be implemented in child classes
+    >>Regular methods (with body)
+    >>Properties
+    Key Points:
+    >>Abstract class cannot be instantiated directly.
+    >>Can have both abstract and non-abstract methods.
+    >>Can have properties and constructor.
+    >>Child classes must implement all abstract methods.
+
+2. Interface in PHP
+    An interface defines a contract that implementing classes must follow.
+    >>All methods in an interface are abstract by default (cannot have method body).
+    >>No properties allowed (except constants).
+    >>A class can implement multiple interfaces, supporting multiple inheritance behavior.
+    Key Points:
+    >>Interfaces cannot have method body (all methods abstract).
+    >>Cannot have properties (only constants).
+    >>Supports multiple inheritance (a class can implement multiple interfaces).
+
+| Feature              | Abstract Class                                      | Interface                                                     |
+| -------------------- | --------------------------------------------------- | ------------------------------------------------------------- |
+| **Instantiation**    | Cannot be instantiated                              | Cannot be instantiated                                        |
+| **Methods**          | Can have both abstract and concrete methods         | All methods are abstract                                      |
+| **Properties**       | Can have properties and constants                   | Cannot have properties; can have constants                    |
+| **Constructors**     | Can have constructors                               | Cannot have constructors                                      |
+| **Inheritance**      | Only single inheritance allowed (extends one class) | Multiple inheritance allowed (implements multiple interfaces) |
+| **Access Modifiers** | Methods can have public, protected, private         | Methods must be public                                        |
+| **Purpose**          | To provide base functionality + contract            | To define a contract for classes to implement                 |
